@@ -1,0 +1,56 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+*.sock
+*.pid.lock
+
+# GitLab data and secrets
+gitlab/data/
+gitlab/logs/
+gitlab/config/gitlab-secrets.json
+gitlab/config/ssh_host_*
+gitlab/config/trusted-certs/
+gitlab/data/backups/
+gitlab/data/git-data/
+gitlab/data/gitaly/
+gitlab/data/gitlab-ci/builds/
+gitlab/data/gitlab-exporter/
+gitlab/data/gitlab-kas/
+gitlab/data/gitlab-rails/
+gitlab/data/gitlab-shell/
+gitlab/data/gitlab-workhorse/
+gitlab/data/logrotate/
+gitlab/data/nginx/
+gitlab/data/postgres-exporter/
+gitlab/data/postgresql/
+gitlab/data/prometheus/
+gitlab/data/redis/
+
+# Entrypoint scripts
+entrypoint.sh
+
+# Pipeline test artifacts
+pipeline-test/
+
+# VSCode settings
+.vscode/
+
+# Others
+*.swp
+*.swo
+
+# Ignore docker-compose override files
+docker-compose.override.yml
